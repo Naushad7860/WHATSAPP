@@ -1,0 +1,54 @@
+.chat {
+    display: grid;
+    grid-template-columns:1fr ;
+    justify-content: space-between;
+    row-gap: 8px;
+}
+.chatbox {
+    height: 75px;
+    display: flex;
+    align-items: center;
+
+}
+.profilebox {
+    height: 60px;
+    
+    
+    
+}
+.profile-pic {
+    object-fit: cover;
+    height: 60px;
+    width: 60px;
+    border-radius: 30px;
+}
+.info{
+    display: inline-block;
+    padding-left: 20px;
+    position:  relative;
+    width: 330px;
+}
+.timing {
+    position: absolute;
+    top: 0px;
+    right: 5px;
+    font-size: 13px;
+}
+.namebox{
+
+}
+.textbox{
+
+}
+.Name{
+    font-size: 18px;
+    margin-top: 0;
+    margin-bottom: 6px;
+    
+}
+.Text {
+margin: 0%;
+font-family: Roboto, Arial;
+font-weight: 300;
+font-size: 14px;
+}
