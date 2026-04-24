@@ -1,20 +1,8 @@
-.chat {
-    display: grid;
-    grid-template-columns:1fr ;
-    justify-content: space-between;
-    row-gap: 8px;
-}
-.chatbox {
-    height: 75px;
-    display: flex;
-    align-items: center;
 
-}
+
+
 .profilebox {
     height: 60px;
-    
-    
-    
 }
 .profile-pic {
     object-fit: cover;
@@ -52,3 +40,5 @@ font-family: Roboto, Arial;
 font-weight: 300;
 font-size: 14px;
 }
+
+

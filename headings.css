@@ -1,0 +1,100 @@
+.header {
+    display: grid;
+    grid-template-columns: 1fr 150fr;
+    column-gap: 2px;
+    align-items: center;
+    position: fixed;
+    height: 52px;
+    object-fit: fill;
+    z-index: 1000;
+    background-color: rgb(251, 252, 252);
+    overflow: hidden;
+
+}
+.whatsapp-logo {
+    height: 45px;
+    width: 45px;
+    object-fit: cover;
+}
+.logo{
+    font-size: 13px;
+    font-weight: 300;
+    
+}
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    column-gap: 2px;
+    align-items: center;
+    width: 60px;
+    margin-top: 36px;
+    position: fixed;
+    top: 25px;
+    left: 0px;
+    right: 0px;
+    bottom: 0px;
+    background-color: rgb(252, 254, 254);
+}
+.section1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    column-gap: 5px;
+    align-items: center;
+    height: 230px;
+    top: 70px;
+    right: 0;
+    left: 0;
+    width: 60px;
+}
+.communities {
+    border-width: 1px;
+    border-bottom-style: solid;
+    border-color: rgb(196, 194, 194);
+    padding-bottom: 10px;
+}
+.chatslogo, .callslogo, .statuslogo,.channelslogo,.communitieslogo {
+    width: 28px;
+    height: 28px;
+}
+.section2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    column-gap: 15px;
+    align-items: center;
+    height: 110px;
+    top: 0%;
+    right: 0;
+    left: 0;
+    width: 60px;
+    padding-top: 10px;
+}
+.archieved-icon,.chatlock-icon,.metaAI-icon 
+{
+    width: 36px;
+}
+.section3{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    column-gap: 10px;
+    align-items: center;
+    padding-bottom: 20px;
+    top: 0;
+    right: 0;
+    width: 60px;
+    height: 100px;
+}
+.media {
+    border-bottom: 1px;
+    border-bottom-style: solid;
+    border-color: rgb(227, 229, 230);
+    padding-bottom: 2px;
+}
+.media-icon, .profile-icon {
+    width: 36px;
+    border-radius: 100%;
+    height: 40px;
+}
